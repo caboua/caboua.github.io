@@ -1,0 +1,14 @@
+# robots.txt du domaine caboua.github.io
+# Les robots ne lisent ce fichier qu'a la racine du domaine : il s'applique
+# a tous les sites publies sous caboua.github.io.
+
+User-agent: *
+Allow: /
+
+# Outils prives : pas d'indexation
+Disallow: /contrat/
+Disallow: /visite-medicale-competence/
+Disallow: /Calendrier/
+Disallow: /guadeloupe/livret/
+
+Sitemap: https://caboua.github.io/guadeloupe/sitemap.xml
